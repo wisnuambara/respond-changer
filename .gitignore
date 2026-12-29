@@ -1,0 +1,16 @@
+# Hasil build
+bin/
+obj/
+dist/
+dist-*/
+publish/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Lain-lain
+*.log
+Thumbs.db
